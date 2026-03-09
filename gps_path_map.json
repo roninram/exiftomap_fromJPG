@@ -1,0 +1,128 @@
+[
+  {
+    "filename": "photo_001.jpg",
+    "filepath": "/demo/photo_001.jpg",
+    "size_bytes": 3200000,
+    "extension": ".jpg",
+    "make": "Apple",
+    "model": "iPhone 14 Pro",
+    "datetimeoriginal": "2024:03:15 08:12:34",
+    "has_gps": true,
+    "gps": {
+      "latitude": 34.7465,
+      "longitude": -92.2896,
+      "altitude_m": 166.5,
+      "gps_time": "08:12:34 UTC",
+      "gps_date": "2024-03-15",
+      "speed": "39.6 km/h"
+    }
+  },
+  {
+    "filename": "photo_002.jpg",
+    "filepath": "/demo/photo_002.jpg",
+    "size_bytes": 3200000,
+    "extension": ".jpg",
+    "make": "Apple",
+    "model": "iPhone 14 Pro",
+    "datetimeoriginal": "2024:03:15 08:25:11",
+    "has_gps": true,
+    "gps": {
+      "latitude": 34.7495,
+      "longitude": -92.2846,
+      "altitude_m": 169.5,
+      "gps_time": "08:25:11 UTC",
+      "gps_date": "2024-03-15",
+      "speed": "39.9 km/h"
+    }
+  },
+  {
+    "filename": "photo_003.jpg",
+    "filepath": "/demo/photo_003.jpg",
+    "size_bytes": 3200000,
+    "extension": ".jpg",
+    "make": "Samsung",
+    "model": "Galaxy S23",
+    "datetimeoriginal": "2024:03:15 08:41:02",
+    "has_gps": true,
+    "gps": {
+      "latitude": 34.7545,
+      "longitude": -92.2776,
+      "altitude_m": 124.5,
+      "gps_time": "08:41:02 UTC",
+      "gps_date": "2024-03-15",
+      "speed": "40.4 km/h"
+    }
+  },
+  {
+    "filename": "photo_004.jpg",
+    "filepath": "/demo/photo_004.jpg",
+    "size_bytes": 3200000,
+    "extension": ".jpg",
+    "make": "Samsung",
+    "model": "Galaxy S23",
+    "datetimeoriginal": "2024:03:15 09:03:45",
+    "has_gps": true,
+    "gps": {
+      "latitude": 34.7615,
+      "longitude": -92.2816,
+      "altitude_m": 131.5,
+      "gps_time": "09:03:45 UTC",
+      "gps_date": "2024-03-15",
+      "speed": "41.1 km/h"
+    }
+  },
+  {
+    "filename": "photo_005.jpg",
+    "filepath": "/demo/photo_005.jpg",
+    "size_bytes": 3200000,
+    "extension": ".jpg",
+    "make": "Apple",
+    "model": "iPhone 14 Pro",
+    "datetimeoriginal": "2024:03:15 09:22:18",
+    "has_gps": true,
+    "gps": {
+      "latitude": 34.7665,
+      "longitude": -92.2916,
+      "altitude_m": 136.5,
+      "gps_time": "09:22:18 UTC",
+      "gps_date": "2024-03-15",
+      "speed": "41.7 km/h"
+    }
+  },
+  {
+    "filename": "photo_006.jpg",
+    "filepath": "/demo/photo_006.jpg",
+    "size_bytes": 3200000,
+    "extension": ".jpg",
+    "make": "Canon",
+    "model": "EOS R6",
+    "datetimeoriginal": "2024:03:15 09:45:55",
+    "has_gps": true,
+    "gps": {
+      "latitude": 34.7645,
+      "longitude": -92.2996,
+      "altitude_m": 134.5,
+      "gps_time": "09:45:55 UTC",
+      "gps_date": "2024-03-15",
+      "speed": "41.4 km/h"
+    }
+  },
+  {
+    "filename": "photo_007.jpg",
+    "filepath": "/demo/photo_007.jpg",
+    "size_bytes": 3200000,
+    "extension": ".jpg",
+    "make": "Canon",
+    "model": "EOS R6",
+    "datetimeoriginal": "2024:03:15 10:10:30",
+    "has_gps": true,
+    "gps": {
+      "latitude": 34.7565,
+      "longitude": -92.3046,
+      "altitude_m": 126.5,
+      "gps_time": "10:10:30 UTC",
+      "gps_date": "2024-03-15",
+      "speed": "40.6 km/h"
+    }
+  }
+]
